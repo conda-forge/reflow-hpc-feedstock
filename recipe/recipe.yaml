@@ -1,5 +1,5 @@
 context:
-  version: "2612.1.0"
+  version: "2612.2.0"
 
 package:
   name: reflow-hpc
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/r/reflow-hpc/reflow_hpc-${{ version }}.tar.gz
-    sha256: ce20920a2dec6bcebb17506515de5b34b479b0dc296067bc7dcec80edaa554b7
+    sha256: c66dd5d417c4e780277229791841fe118671644eeaf35053cfc03eed847ec67f
 
 build:
   number: 0
